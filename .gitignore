@@ -1,0 +1,17 @@
+# Sorties de production locales (PDF, exports) — non versionnées
+dist/
+tmp/
+production/tmp/
+
+# Données personnelles — ne JAMAIS pousser sur le dépôt
+# rendus et dépôts d'apprenants (copies, notes, appréciations)
+evaluation/**/rendus/
+
+# Verrous et fichiers temporaires (OnlyOffice, éditeurs)
+.~lock.*
+*.~lock*
+~$*
+
+# Système
+.DS_Store
+Thumbs.db
