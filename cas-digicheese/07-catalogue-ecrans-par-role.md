@@ -20,8 +20,9 @@ l'équipe projet, non diffusable. Aucun chiffre nouveau : les chiffres cités vi
 > leur ordre : c'est votre travail — et ce catalogue ne classe rien par priorité.
 
 Ce catalogue emploie les codes `P01` à `P08` : ils renvoient aux huit processus de l'entreprise. Ces
-processus ont été cartographiés par les apprenants eux-mêmes, dans le cours « Processus métier côté
-métier » ; si le cours de maquettage est suivi seul, la fiche de processus est fournie avec le dossier.
+processus ont été **travaillés** dans le cours « Processus métier côté métier » — la carte des huit y
+est projetée en séance, et chaque sous-groupe en approfondit un ; si le cours de maquettage est suivi
+seul, la fiche de processus est fournie avec le dossier.
 
 ## Comment s'en servir
 
