@@ -16,6 +16,7 @@ et les quatre lectures hors séance.
 | `supports/trames/` | Les neuf trames d'atelier, A1 à A7 |
 | `supports/` | Les deux fiches mémo (architecture applicative ; sécurité et accessibilité à l'écran) et la grille de revue de validation |
 | `reserves/` | Les quatre lectures hors séance — décrites plus bas |
+| `evaluation/` | Le QCM de fin de cours — vingt questions, remis en séance et fait à la maison |
 
 Le dossier de cas se lit dans l'ordre de ses numéros. Les pièces `03`, `04` et `08` n'en font pas
 partie : la cartographie des processus et le cahier des charges fonctionnel sont tenus en interne, et

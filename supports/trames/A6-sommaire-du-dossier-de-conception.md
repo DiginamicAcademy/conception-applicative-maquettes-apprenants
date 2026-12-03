@@ -6,7 +6,8 @@ représentatives, dossier de conception et revue de validation**
 **Durée : 1 h 30, par sous-groupe.**
 
 **Ce que ce travail vaut : la moitié de la note du cours — l'autre moitié est le QCM. Note unique par
-sous-groupe, moyenne de quatre critères de poids égal (voir la grille d'évaluation).**
+sous-groupe, moyenne de quatre critères de poids égal (voir la grille d'évaluation remise par le formateur
+lors de la revue).**
 
 Sous-groupe : _______________________________________________
 

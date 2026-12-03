@@ -30,7 +30,7 @@
 
 ## Objectifs
 
-À l'issue de ce module, l'apprenant sait :
+À l'issue de ce module, vous savez :
 
 1. **Distinguer** les pièces d'un dossier de conception, dire lesquelles ce cours produit et lesquelles viennent d'ailleurs, et ne pas chercher dans son dossier une pièce qui n'était pas demandée.
 2. **Assembler** un dossier où chaque maquette porte son écran, ses annotations, sa ligne de traçabilité et la décision attendue du commanditaire.

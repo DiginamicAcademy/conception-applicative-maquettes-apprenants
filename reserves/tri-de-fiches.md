@@ -118,12 +118,7 @@ Un tri ne dit pas si une arborescence est **utilisable** : une structure dont le
 cohérents peut rester introuvable. Il ne remplace ni l'entretien ni l'observation du travail réel : il
 dit comment les gens classent, pas comment ils travaillent.
 
-## 8. Repères à vérifier
-
-- **Le nombre d'items par jeu de fiches et le nombre de participants** varient selon les sources et
-  l'hétérogénéité du domaine ; ces valeurs ne sont pas vérifiées ici : aucun chiffre n'est avancé.
-
-## 9. Référence employée
+## 8. Référence employée
 
 Nielsen Norman Group, *Card Sorting: Uncover Users' Mental Models* —
 https://www.nngroup.com/articles/card-sorting-definition/ — référence vérifiée à l'ouverture : elle

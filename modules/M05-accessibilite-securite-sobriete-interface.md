@@ -37,7 +37,7 @@ voit sur un écran** — sans quoi la maquette reste une illustration et le doss
 
 ## Objectifs
 
-À l'issue de ce module, l'apprenant sait :
+À l'issue de ce module, vous savez :
 
 1. **identifier**, devant un écran donné, laquelle des quatre questions de sécurité cet écran traite ;
 2. **traduire** une exigence du dossier de besoins en un élément de maquette, et **annoter** cet

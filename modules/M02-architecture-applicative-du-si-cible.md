@@ -41,7 +41,7 @@ de servir.
 
 ## Objectifs
 
-À l'issue de ce module, l'apprenant sait :
+À l'issue de ce module, vous savez :
 
 1. distinguer ce que chaque couche d'une application décide et ce qu'elle ne décide pas ;
 2. situer un schéma d'architecture au bon niveau d'abstraction, et s'arrêter au niveau composant ;

@@ -70,8 +70,8 @@ réobserve) ; et **ce qui compte est la représentativité par la tâche**, pas 
 personne qui tient réellement le rôle concerné vaut mieux qu'un panel varié qui ne fait jamais ce
 travail.
 
-Le repère souvent cité de « cinq participants par tournée » n'est pas vérifié dans la passe de
-références du cours : il est mentionné comme repère de pratique, à contrôler avant citation.
+Le repère souvent cité de « cinq participants par tournée » est un ordre de grandeur de pratique, pas
+une règle établie : le nombre utile dépend de l'hétérogénéité des usages.
 
 ## 5. Ce qu'on fait du résultat
 
@@ -115,13 +115,7 @@ problème par son **écran** et par son **étape**, le distinguer de ce qui gên
 qui a été vu plutôt qu'affirmer un ressenti. C'est ce que demande la revue jouée en fin de cours
 quand elle exige, pour chaque décision, un motif et une trace.
 
-## 8. Repères à vérifier
-
-- **Le nombre de participants par tournée** (repère de « cinq ») et **l'origine de l'échelle de
-  sévérité** en quatre paliers : ni l'un ni l'autre n'est vérifié dans la passe de références du
-  cours. À contrôler avant toute citation en formation.
-
-## 9. Référence employée
+## 8. Référence employée
 
 Jakob Nielsen, *10 Usability Heuristics for User Interface Design* (1994, relu 2024) —
 https://www.nngroup.com/articles/ten-usability-heuristics/ — référence vérifiée à l'ouverture : elle

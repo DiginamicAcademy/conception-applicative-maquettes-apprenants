@@ -303,7 +303,7 @@ deux pages. Un sous-groupe propose de réduire la police pour le faire tenir sur
 
 **Options.**
 - A. La sobriété, ici, c'est d'arbitrer le contenu, pas de réduire la police : le papier est un consommable du cas et le bon tient sur une page, par exigence écrite.
-- B. C'est la bonne réponse : le bon doit tenir sur une page, et la police est le levier le plus simple.
+- B. Réduire la police d'un cran : le bon tient alors sur une page, l'exigence écrite est respectée et aucun contenu n'est perdu.
 - C. C'est inutile : le papier n'a pas d'impact, seul compte ce que consomment les serveurs.
 - D. Il faut retirer du bon les mentions obligatoires pour gagner la place nécessaire.
 

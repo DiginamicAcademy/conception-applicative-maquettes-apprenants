@@ -37,7 +37,7 @@ suivants n'ont rien à représenter ni à défendre.
 
 ## Objectifs
 
-À l'issue de ce module, l'apprenant sait :
+À l'issue de ce module, vous savez :
 
 1. **lire** un dossier de besoins en quatre passes et noter ce que chaque passe doit produire ;
 2. **distinguer** un acteur, un rôle et un droit, et reconnaître un interdit explicite dans un texte

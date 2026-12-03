@@ -122,9 +122,3 @@ procédure écrite. Il est alors un outil de travail interne, discuté et révis
 contractuelle. Le décrire ici ne revient pas à le recommander pour un dossier de conception : ce sont
 deux usages différents, et le cours ne traite que le second.
 
-## 8. Repères à vérifier
-
-- **L'origine de la carte d'empathie** et les variantes de son canevas ne sont pas vérifiées dans la
-  passe de références du cours : à contrôler avant citation.
-- **La taille d'échantillon** à partir de laquelle un persona est fondé n'a pas de réponse unique :
-  elle dépend de l'hétérogénéité des usages. Aucun chiffre n'est avancé ici.

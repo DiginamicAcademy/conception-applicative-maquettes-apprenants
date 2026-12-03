@@ -73,9 +73,9 @@ comptes existants. C'est l'origine de la moitié des vulnérabilités du dossier
 | Cabinet informatique | 1 (2 personnes) — joue le rôle de **DSI** et de maître d'œuvre de la refonte | `[hypothèse de cas]` | incarne la partie prenante « DSI » du dossier professionnel pour une TPE |
 | Cabinet comptable | 1 (export mensuel des ventes) | `[hypothèse de cas]` | dépendance externe du processus de facturation |
 
-> Le **DSI** du dossier professionnel n'est pas un service interne : c'est ce cabinet, prestataire historique de
-> l'application Access depuis 2014. À dire explicitement aux apprenants, sinon ils cherchent un
-> service informatique qui n'existe pas.
+> Le **DSI** du dossier professionnel n'est pas un service interne : c'est ce cabinet informatique,
+> prestataire historique, qui a mis en service l'application Access en 2014 et la maintient depuis.
+> L'entreprise n'a pas de service informatique.
 
 ### 1.4 Chronologie du cas
 

@@ -28,7 +28,7 @@
 
 ## Objectifs
 
-À l'issue de ce module, l'apprenant sait :
+À l'issue de ce module, vous savez :
 
 1. **lire et produire un wireflow** : une séquence d'écrans complète, avec ses embranchements, ses retours et ses impasses ;
 2. **énumérer les états d'un écran** et rattacher chacun à un critère d'acceptation déjà écrit, jamais à une intuition ;

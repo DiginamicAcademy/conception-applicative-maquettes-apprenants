@@ -26,7 +26,7 @@ Ce module porte la part **« afin de produire des maquettes représentatives »*
 
 ## Objectifs
 
-À l'issue de ce module, l'apprenant sait :
+À l'issue de ce module, vous savez :
 
 1. **Découper** un écran en grandes zones et **justifier** leur hiérarchie par le rôle qui l'utilise.
 2. **Déduire** une arborescence de trois rôles à partir de leurs zonings, en tenant les règles de profondeur et de clics.

@@ -1,5 +1,4 @@
 # Sorties de production locales (PDF, exports) — non versionnées
-# dist/ n est plus ignore : les PDF livrables sont versionnes (decision de Valentin, 02/12/2026)
 tmp/
 production/tmp/
 

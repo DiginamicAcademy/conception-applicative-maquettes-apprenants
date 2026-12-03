@@ -111,10 +111,3 @@ preuve de besoin. Dans la chaîne du cours, une piste de sprint entre comme **hy
 au dossier de besoins — elle ne remplace aucune des pièces que ce dossier exige, et elle ne s'ajoute
 pas au dossier de conception comme si elle avait été commandée.
 
-## 6. Repères à vérifier
-
-- **L'attribution historique** de la démarche (écoles, agences, ouvrages fondateurs) et la liste
-  exacte de ses phases varient selon les auteurs. Ces éléments ne sont pas vérifiés dans la passe de
-  références du cours : à contrôler avant toute citation en formation.
-- **Les durées du sprint** proposées ici sont un choix de format, pas une norme : d'autres découpages
-  circulent, avec des durées très différentes selon l'ampleur de la question traitée.
